@@ -1,16 +1,18 @@
-## Hi there 👋
+## About me
 
-<!--
-**konradweh/konradweh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Master’s student in **Physics and Technology for Space Applications** with a focus on
+space propulsion, physics-based simulation, and experimental research.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+
+Python · C++ · Git · LaTeX · Numerical methods · Data analysis
+
+
+###
+
+<div align="left">
+  <a href="https://www.linkedin.com/in/konrad-wehkamp-03339a376/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  </a>
+</div>
